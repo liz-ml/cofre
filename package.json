@@ -1,0 +1,10 @@
+{
+  "name": "cofre",
+  "private": true,
+  "description": "Cofre de senhas Offline-First e Zero-Knowledge (Desktop + Mobile + OAuth Lab em Go)",
+  "scripts": { 
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
+

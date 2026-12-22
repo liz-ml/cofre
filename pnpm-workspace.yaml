@@ -1,0 +1,5 @@
+#avisa o pnpm que os pacotes TypeScript do monorepo ficam em packages/* e apps/*
+
+packages: #chave que o pnpm busca para identificar os pacotes do monorepo
+  - "packages/*" # pacotes em ./packages
+  - "apps/*"

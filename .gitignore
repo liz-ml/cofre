@@ -1,0 +1,23 @@
+# Dependências (Node / pnpm)
+node_modules/
+
+# Arquivos gerados em build e cobertura de testes
+dist/
+coverage/
+*.tsbuildinfo
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+!.env.example
+
+# Segurança: nunca versionar bancos locais ou arquivos-chave do cofre
+*.sqlite
+*.sqlite3
+*.db
+*.keyfile
+
+# Logs e arquivos temporários do sistema operacional
+*.log
+.DS_Store
+Thumbs.db
